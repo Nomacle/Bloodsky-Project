@@ -1,35 +1,17 @@
-# NullSky Mod
+# BloodSky
 
-A psychological horror mod for Minecraft that gradually transforms the world through mysterious anomalies appearing in the sky.
+A mysterious Minecraft Forge mod for 1.20.1.
 
-## Current Version
+Current Version: 0.1
 
-**v0.0**
+## Content
 
-## Current Content
+- Fracture Block
+- Glitch Item
 
-* Fracture Block
-* Glitch Food Item
+## Planned
 
-## Project Goal
-
-NullSky is a psychological horror mod focused on atmosphere, mystery, and the gradual corruption of reality.
-
-The world starts completely normal, but over time strange anomalies begin to appear. As the corruption spreads, the environment becomes increasingly unsettling, encouraging exploration and discovery.
-
-The mod focuses on psychological horror rather than combat, jumpscares, or constant monster encounters.
-
-## Minecraft Version
-
-* Minecraft 1.20.1
-* Forge
-
-## Installation
-
-Not available yet.
-
-## Development Status
-
-The project is currently in its early development stage.
-
-More content, mechanics, structures, entities, and lore will be added in future updates.
+- Lore system
+- Corruption mechanics
+- New dimensions
+- Reality fractures

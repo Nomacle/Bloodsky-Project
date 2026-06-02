@@ -1,4 +1,4 @@
-package com.gitst.nullsky;
+package com.gitst.bloodsky;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
@@ -27,11 +27,11 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import org.slf4j.Logger;
 
-@Mod(NullSky.MODID)
-public class NullSky {
+@Mod(BloodSky.MODID)
+public class BloodSky {
 
     // ID interno do mod
-    public static final String MODID = "nullsky";
+    public static final String MODID = "bloodsky";
 
     private static final Logger LOGGER = LogUtils.getLogger();
 
@@ -68,10 +68,10 @@ public class NullSky {
                                     .build())));
 
     // Aba criativa do mod
-    public static final RegistryObject<CreativeModeTab> NULLSKY_TAB =
-            CREATIVE_MODE_TABS.register("nullsky_tab",
+    public static final RegistryObject<CreativeModeTab> BLOODSKY_TAB =
+            CREATIVE_MODE_TABS.register("bloodsky_tab",
                     () -> CreativeModeTab.builder()
-                            .title(net.minecraft.network.chat.Component.translatable("itemGroup.nullsky_tab"))
+                            .title(net.minecraft.network.chat.Component.translatable("itemGroup.bloodsky_tab"))
                             .withTabsBefore(CreativeModeTabs.COMBAT)
                             .icon(() -> GLITCH.get().getDefaultInstance())
                             .displayItems((parameters, output) -> {
@@ -80,7 +80,7 @@ public class NullSky {
                             })
                             .build());
 
-    public NullSky(FMLJavaModLoadingContext context) {
+    public BloodSky(FMLJavaModLoadingContext context) {
 
         IEventBus modEventBus = context.getModEventBus();
 
@@ -97,7 +97,7 @@ public class NullSky {
 
     private void commonSetup(final FMLCommonSetupEvent event) {
 
-        LOGGER.info("NullSky carregado.");
+        LOGGER.info("BloodSky carregado.");
 
         if (Config.logDirtBlock) {
             LOGGER.info("DIRT BLOCK >> {}",
