@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "nullsky:block/fracture"
+      "model": "bloodsky:block/fracture"
     }
   }
 }

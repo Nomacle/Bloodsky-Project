@@ -7,6 +7,11 @@ Current Version: 0.1
 ## Content
 
 - Fracture Block
+- Blood Plate
+- ?
+- .
+- !
+- Cross Block
 - Glitch Item
 
 ## Planned

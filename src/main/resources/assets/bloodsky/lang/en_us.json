@@ -1,6 +1,12 @@
 {
   "item.bloodsky.glitch": "Glitch",
+
   "block.bloodsky.fracture": "Fracture",
-  "itemGroup.bloodsky_tab": "BloodSky",
-  "itemGroup.bloodsky": "BloodSky"
+  "block.bloodsky.question": "?",
+  "block.bloodsky.exclamation": "!",
+  "block.bloodsky.cross": "Cross",
+  "block.bloodsky.dot": ".",
+  "block.bloodsky.blood_plate": "Blood Plate",
+
+  "itemGroup.bloodsky_tab": "BloodSky"
 }

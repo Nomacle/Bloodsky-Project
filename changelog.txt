@@ -3,8 +3,16 @@
 ## v0.1
 
 * New mod name: BloodSky
-* Added 5 new blocks & 2 new itens
-* New lore
+* Added blocks:
+  * Fracture
+  * Question (?)
+  * Exclamation (!)
+  * Cross
+  * Dot (.)
+  * Blood Plate
+* Added Portuguese (Brazil) localization
+* Added textures for all blocks
+* Updated creative tab
 
 ## v0.2
 
