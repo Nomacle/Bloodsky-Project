@@ -55,37 +55,48 @@ public class BloodSky {
     public static final RegistryObject<Block> FRACTURE =
             BLOCKS.register("fracture",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.STONE)));
+                            .mapColor(MapColor.STONE)
+                            .instabreak()
+                            .noLootTable()));
 
     // ? - bloco misterioso relacionado ao céu
     public static final RegistryObject<Block> QUESTION =
             BLOCKS.register("question",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_LIGHT_BLUE)));
+                            .mapColor(MapColor.COLOR_LIGHT_BLUE)
+                            .strength(-1.0F, 3600000.0F)
+                            .noLootTable()));
 
     // ! - bloco do céu vermelho corrompido
     public static final RegistryObject<Block> EXCLAMATION =
             BLOCKS.register("exclamation",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_RED)));
+                            .mapColor(MapColor.COLOR_RED)
+                            .strength(-1.0F, 3600000.0F)
+                            .noLootTable()));
 
     // Cross - usado em estruturas
     public static final RegistryObject<Block> CROSS =
             BLOCKS.register("cross",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_BLACK)));
+                            .mapColor(MapColor.COLOR_BLACK)
+                            .strength(5.0F, 6.0F)));
 
     // . - vazio
     public static final RegistryObject<Block> DOT =
             BLOCKS.register("dot",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_GRAY)));
+                            .mapColor(MapColor.COLOR_GRAY)
+                            .instabreak()
+                            .noLootTable()));
 
     // Material orgânico vivo
     public static final RegistryObject<Block> BLOOD_PLATE =
             BLOCKS.register("blood_plate",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_RED)));
+                            .mapColor(MapColor.COLOR_RED)
+                            .strength(1.0F)
+                            .noLootTable()));
 
     // Portal relacionado às falhas da realidade
     public static final RegistryObject<Block> GLITCH_PORTAL =
@@ -97,7 +108,9 @@ public class BloodSky {
     public static final RegistryObject<Block> STEAK_BLOCK =
             BLOCKS.register("steak_block",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_RED)));
+                            .mapColor(MapColor.COLOR_RED)
+                            .strength(1.0F)
+                            .noLootTable()));
 
     // =========================================================
     // BLOCK ITEMS
@@ -139,6 +152,7 @@ public class BloodSky {
     // ITEMS
     // =========================================================
 
+    // Item consumível principal
     public static final RegistryObject<Item> GLITCH =
             ITEMS.register("glitch",
                     () -> new Item(new Item.Properties()
@@ -147,6 +161,11 @@ public class BloodSky {
                                     .nutrition(1)
                                     .saturationMod(2f)
                                     .build())));
+
+    // Item usado futuramente como drop de Blood Plate e Steak Block
+    public static final RegistryObject<Item> BLOOD =
+            ITEMS.register("blood",
+                    () -> new Item(new Item.Properties()));
 
     // =========================================================
     // CREATIVE TAB
@@ -160,8 +179,9 @@ public class BloodSky {
                             .icon(() -> GLITCH.get().getDefaultInstance())
                             .displayItems((parameters, output) -> {
 
-                                // Item principal
+                                // Itens
                                 output.accept(GLITCH.get());
+                                output.accept(BLOOD.get());
 
                                 // Blocos
                                 output.accept(GLITCH_PORTAL_ITEM.get());

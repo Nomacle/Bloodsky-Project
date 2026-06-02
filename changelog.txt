@@ -2,18 +2,66 @@
 
 ## v0.1
 
-* New mod name: BloodSky
-* Added blocks:
-  * Fracture
-  * Question (?)
-  * Exclamation (!)
-  * Cross
-  * Dot (.)
-  * Blood Plate
+### Project
+
+* Renamed project from NullSky to BloodSky
+* Fixed MODID configuration
+* Fixed assets loading
+* Fixed language loading
+* Fixed creative tab translation
+* Fixed texture loading issues
+
+### Blocks Added
+
+* Glitch Portal
+* Fracture
+* Question (?)
+* Exclamation (!)
+* Cross
+* Dot (.)
+* Blood Plate
+* Steak Block
+
+### Items Added
+
+* Glitch
+* Blood
+
+### Localization
+
+* Added English localization
 * Added Portuguese (Brazil) localization
-* Added textures for all blocks
-* Updated creative tab
+
+### Assets
+
+* Added block models
+* Added blockstates
+* Added item models
+* Added textures for blocks
+* Added textures for items
+
+### Block Properties
+
+* Fracture breaks instantly and drops nothing
+* Dot breaks instantly and drops nothing
+* Question is currently unbreakable
+* Exclamation is currently unbreakable
+* Cross is resistant and drops itself
+* Blood Plate is breakable and currently drops nothing
+* Steak Block is breakable and currently drops nothing
+
+### Creative Tab
+
+* Added BloodSky creative tab
+* Added all current items and blocks
 
 ## v0.2
 
-Work in progress...
+Planned:
+
+* BloodSky event
+* Custom loot tables
+* Blood drops
+* Glitch Portal mechanics
+* Lore expansion
+* Reality corruption systems
