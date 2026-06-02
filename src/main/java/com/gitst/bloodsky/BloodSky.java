@@ -34,6 +34,10 @@ public class BloodSky {
 
     private static final Logger LOGGER = LogUtils.getLogger();
 
+    // =========================================================
+    // REGISTERS
+    // =========================================================
+
     public static final DeferredRegister<Block> BLOCKS =
             DeferredRegister.create(ForgeRegistries.BLOCKS, MODID);
 
@@ -43,39 +47,61 @@ public class BloodSky {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
 
-    // Blocks
+    // =========================================================
+    // BLOCKS
+    // =========================================================
 
+    // Fracture - rachadura na realidade
     public static final RegistryObject<Block> FRACTURE =
             BLOCKS.register("fracture",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.STONE)));
 
+    // ? - bloco misterioso relacionado ao céu
     public static final RegistryObject<Block> QUESTION =
             BLOCKS.register("question",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.COLOR_LIGHT_BLUE)));
 
+    // ! - bloco do céu vermelho corrompido
     public static final RegistryObject<Block> EXCLAMATION =
             BLOCKS.register("exclamation",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.COLOR_RED)));
 
+    // Cross - usado em estruturas
     public static final RegistryObject<Block> CROSS =
             BLOCKS.register("cross",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.COLOR_BLACK)));
 
+    // . - vazio
     public static final RegistryObject<Block> DOT =
             BLOCKS.register("dot",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.COLOR_GRAY)));
 
+    // Material orgânico vivo
     public static final RegistryObject<Block> BLOOD_PLATE =
             BLOCKS.register("blood_plate",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.COLOR_RED)));
 
-    // Block Items
+    // Portal relacionado às falhas da realidade
+    public static final RegistryObject<Block> GLITCH_PORTAL =
+            BLOCKS.register("glitch_portal",
+                    () -> new Block(BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.COLOR_PURPLE)));
+
+    // Bloco de carne viva
+    public static final RegistryObject<Block> STEAK_BLOCK =
+            BLOCKS.register("steak_block",
+                    () -> new Block(BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.COLOR_RED)));
+
+    // =========================================================
+    // BLOCK ITEMS
+    // =========================================================
 
     public static final RegistryObject<Item> FRACTURE_ITEM =
             ITEMS.register("fracture",
@@ -101,7 +127,17 @@ public class BloodSky {
             ITEMS.register("blood_plate",
                     () -> new BlockItem(BLOOD_PLATE.get(), new Item.Properties()));
 
-    // Item Glitch
+    public static final RegistryObject<Item> GLITCH_PORTAL_ITEM =
+            ITEMS.register("glitch_portal",
+                    () -> new BlockItem(GLITCH_PORTAL.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> STEAK_BLOCK_ITEM =
+            ITEMS.register("steak_block",
+                    () -> new BlockItem(STEAK_BLOCK.get(), new Item.Properties()));
+
+    // =========================================================
+    // ITEMS
+    // =========================================================
 
     public static final RegistryObject<Item> GLITCH =
             ITEMS.register("glitch",
@@ -112,7 +148,9 @@ public class BloodSky {
                                     .saturationMod(2f)
                                     .build())));
 
-    // Creative Tab
+    // =========================================================
+    // CREATIVE TAB
+    // =========================================================
 
     public static final RegistryObject<CreativeModeTab> BLOODSKY_TAB =
             CREATIVE_MODE_TABS.register("bloodsky_tab",
@@ -122,17 +160,28 @@ public class BloodSky {
                             .icon(() -> GLITCH.get().getDefaultInstance())
                             .displayItems((parameters, output) -> {
 
+                                // Item principal
                                 output.accept(GLITCH.get());
 
-                                output.accept(FRACTURE_ITEM.get());
-                                output.accept(QUESTION_ITEM.get());
-                                output.accept(EXCLAMATION_ITEM.get());
-                                output.accept(CROSS_ITEM.get());
+                                // Blocos
+                                output.accept(GLITCH_PORTAL_ITEM.get());
+
                                 output.accept(DOT_ITEM.get());
+                                output.accept(EXCLAMATION_ITEM.get());
+                                output.accept(QUESTION_ITEM.get());
+
+                                output.accept(CROSS_ITEM.get());
+                                output.accept(FRACTURE_ITEM.get());
+
                                 output.accept(BLOOD_PLATE_ITEM.get());
+                                output.accept(STEAK_BLOCK_ITEM.get());
 
                             })
                             .build());
+
+    // =========================================================
+    // CONSTRUCTOR
+    // =========================================================
 
     public BloodSky(FMLJavaModLoadingContext context) {
 
@@ -149,6 +198,10 @@ public class BloodSky {
         context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 
+    // =========================================================
+    // COMMON SETUP
+    // =========================================================
+
     private void commonSetup(final FMLCommonSetupEvent event) {
 
         LOGGER.info("BloodSky carregado.");
@@ -164,10 +217,18 @@ public class BloodSky {
                 LOGGER.info("ITEM >> {}", item));
     }
 
+    // =========================================================
+    // SERVER EVENTS
+    // =========================================================
+
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
         LOGGER.info("Servidor iniciando.");
     }
+
+    // =========================================================
+    // CLIENT EVENTS
+    // =========================================================
 
     @Mod.EventBusSubscriber(
             modid = MODID,

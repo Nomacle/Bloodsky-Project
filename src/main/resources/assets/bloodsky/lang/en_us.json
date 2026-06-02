@@ -7,6 +7,8 @@
   "block.bloodsky.cross": "Cross",
   "block.bloodsky.dot": ".",
   "block.bloodsky.blood_plate": "Blood Plate",
+  "block.bloodsky.glitch_portal": "Glitch Portal",
+  "block.bloodsky.steak_block": "Steak Block",
 
   "itemGroup.bloodsky_tab": "BloodSky"
 }
