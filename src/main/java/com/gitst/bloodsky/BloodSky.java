@@ -80,7 +80,9 @@ public class BloodSky {
             BLOCKS.register("cross",
                     () -> new Block(BlockBehaviour.Properties.of()
                             .mapColor(MapColor.COLOR_BLACK)
-                            .strength(5.0F, 6.0F)));
+                            .strength(-1.0F, 3600000.0F)
+                            .noLootTable()
+                            .noCollission()));
 
     // . - vazio
     public static final RegistryObject<Block> DOT =
@@ -102,7 +104,10 @@ public class BloodSky {
     public static final RegistryObject<Block> GLITCH_PORTAL =
             BLOCKS.register("glitch_portal",
                     () -> new Block(BlockBehaviour.Properties.of()
-                            .mapColor(MapColor.COLOR_PURPLE)));
+                            .mapColor(MapColor.COLOR_PURPLE)
+                            .strength(-1.0F, 3600000.0F)
+                            .noLootTable()
+                            .noCollission()));
 
     // Bloco de carne viva
     public static final RegistryObject<Block> STEAK_BLOCK =
