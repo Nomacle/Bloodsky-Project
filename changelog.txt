@@ -10,6 +10,7 @@
 * Fixed language loading
 * Fixed creative tab translation
 * Fixed texture loading issues
+* Reorganized registries into ModBlocks, ModItems and ModCreativeTabs
 
 ### Blocks Added
 
@@ -39,6 +40,14 @@
 * Added item models
 * Added textures for blocks
 * Added textures for items
+* Added animated textures
+
+### Loot Tables
+
+* Added custom loot tables
+* Blood Plate now drops Blood
+* Steak Block now drops Blood
+* Blood drop amount varies between 3 and 4
 
 ### Block Properties
 
@@ -46,23 +55,35 @@
 * Dot breaks instantly and drops nothing
 * Question is currently unbreakable
 * Exclamation is currently unbreakable
-* Cross is resistant and drops itself
-* Blood Plate is breakable and currently drops nothing
-* Steak Block is breakable and currently drops nothing
+* Cross is unbreakable
+* Cross has no collision
+* Glitch Portal has no collision
+* Blood Plate is breakable
+* Steak Block is breakable
 
 ### Creative Tab
 
 * Added BloodSky creative tab
 * Added all current items and blocks
 
+### Visual Direction
+
+* Established retro horror visual style
+* Added animated organic blocks
+* Added animated Glitch block
+* Began experimentation with atmospheric visual effects
+
+---
+
 ## v0.2
 
 Planned:
 
+* New anomaly blocks
+* First generated structures
+* Environmental storytelling
 * BloodSky event
-* Custom loot tables
-* Blood drops
+* Atmospheric fog system
 * Glitch Portal mechanics
 * Lore expansion
 * Reality corruption systems
-

@@ -1,8 +1,10 @@
 # BloodSky
 
-A mysterious psychological horror Minecraft Forge mod for 1.20.1.
+A psychological horror Minecraft Forge mod focused on reality corruption, anomalies and environmental storytelling.
 
 Current Version: 0.1
+
+---
 
 ## Content
 
@@ -22,6 +24,8 @@ Current Version: 0.1
 * Glitch
 * Blood
 
+---
+
 ## Current Features
 
 * Custom creative tab
@@ -29,18 +33,88 @@ Current Version: 0.1
 * Portuguese (Brazil) localization
 * Custom block textures
 * Custom item textures
-* Basic block behaviors
+* Animated textures
+* Custom loot tables
+* Blood drops from organic materials
+* Basic anomaly-themed blocks
 * Reality-themed building blocks
 
-## Planned
+---
+
+## Current Block Behavior
+
+### Fracture
+
+* Breaks instantly
+* Drops nothing
+
+### Dot
+
+* Breaks instantly
+* Drops nothing
+
+### Question
+
+* Unbreakable
+* Drops nothing
+
+### Exclamation
+
+* Unbreakable
+* Drops nothing
+
+### Cross
+
+* Unbreakable
+* No collision
+* Drops nothing
+
+### Glitch Portal
+
+* No collision
+* Portal mechanics not implemented yet
+
+### Blood Plate
+
+* Breakable
+* Drops 3–4 Blood
+
+### Steak Block
+
+* Breakable
+* Drops 3–4 Blood
+
+---
+
+## Visual Direction
+
+BloodSky uses a retro-inspired visual style combined with psychological horror elements.
+
+The goal is to create a world that feels familiar at first glance, but increasingly strange and unsettling over time.
+
+Themes include:
+
+* Reality corruption
+* Anomalies
+* Isolation
+* Hidden meanings
+* Environmental storytelling
+
+---
+
+## Planned Features
 
 ### BloodSky Event
 
 A world event where the sky becomes corrupted and reality begins to change.
 
+### Structures
+
+Strange locations tied to the lore of the BloodSky.
+
 ### Lore System
 
-Hidden structures, symbols and environmental storytelling.
+Hidden symbols, structures and environmental storytelling.
 
 ### Glitch Dimension
 
@@ -58,13 +132,18 @@ Expansion of Blood Plate, Steak Block and other organic blocks.
 
 Unknown creatures connected to the BloodSky.
 
-## Development
+---
+
+## Development Environment
 
 * Minecraft Forge 1.20.1
 * Forge 47.4.20
 * Java 17
 * IntelliJ IDEA
+* Git + GitHub
+
+---
 
 ## License
 
-All rights reserved.
+All rights reserved
