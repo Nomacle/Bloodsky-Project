@@ -30,6 +30,15 @@ public class ModBlocks {
                             .instabreak()
                             .noLootTable()));
 
+    // Fracture Portal - rachadura utilizada como portal
+    public static final RegistryObject<Block> FRACTURE_PORTAL =
+            BLOCKS.register("fracture_portal",
+                    () -> new Block(BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .strength(-1.0F, 3600000.0F)
+                            .noLootTable()
+                            .noCollission()));
+
     // ? - bloco misterioso relacionado ao céu
     public static final RegistryObject<Block> QUESTION =
             BLOCKS.register("question",

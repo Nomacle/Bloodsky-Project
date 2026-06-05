@@ -37,6 +37,7 @@ public class ModCreativeTabs {
 
                                 // Blocos
                                 output.accept(ModItems.GLITCH_PORTAL_ITEM.get());
+                                output.accept(ModItems.FRACTURE_PORTAL_ITEM.get());
 
                                 output.accept(ModItems.DOT_ITEM.get());
                                 output.accept(ModItems.EXCLAMATION_ITEM.get());

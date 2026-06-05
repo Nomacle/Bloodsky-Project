@@ -48,6 +48,12 @@ public class ModItems {
                             ModBlocks.FRACTURE.get(),
                             new Item.Properties()));
 
+    public static final RegistryObject<Item> FRACTURE_PORTAL_ITEM =
+            ITEMS.register("fracture_portal",
+                    () -> new BlockItem(
+                            ModBlocks.FRACTURE_PORTAL.get(),
+                            new Item.Properties()));
+
     public static final RegistryObject<Item> QUESTION_ITEM =
             ITEMS.register("question",
                     () -> new BlockItem(
