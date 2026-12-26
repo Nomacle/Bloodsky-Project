@@ -1,0 +1,18 @@
+{
+  "type": "bloodsky:the_archive",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "bloodsky:the_archive",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "lakes": false,
+      "features": false,
+      "structure_overrides": []
+    }
+  }
+}

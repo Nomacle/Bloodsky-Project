@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:recorder"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.bestiary"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.bestiary.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/grinning_one"
+}

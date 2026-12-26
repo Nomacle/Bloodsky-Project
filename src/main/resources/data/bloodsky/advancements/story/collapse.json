@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:last_sign"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.collapse"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.collapse.desc"
+    },
+    "frame": "task",
+    "hidden": true,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/day19"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:disc_lost"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.disc_lost"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.disc_lost.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/wonderland"
+}

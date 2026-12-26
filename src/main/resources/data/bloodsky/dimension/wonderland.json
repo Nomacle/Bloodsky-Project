@@ -1,0 +1,18 @@
+{
+  "type": "bloodsky:wonderland",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "bloodsky:wonderland",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "lakes": false,
+      "features": false,
+      "structure_overrides": []
+    }
+  }
+}

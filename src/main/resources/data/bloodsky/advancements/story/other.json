@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:camera"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.other"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.other.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/silhouette"
+}

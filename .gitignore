@@ -1,25 +1,42 @@
-# eclipse
-bin
-*.launch
-.settings
-.metadata
+# Gradle e arquivos gerados
+.gradle/
+build/
+dist/
+bin/
+out/
+*.class
+*.jar
+!/gradle/wrapper/gradle-wrapper.jar
+*.zip
+
+# Ambientes de execução e depuração
+run/
+run-*/
+saves/
+logs/
+*.log
+*.tmp
+*.bak
+
+# IDEs e cache local
+.idea/
+.vscode/
+.settings/
+.metadata/
 .classpath
 .project
-
-# idea
-out
-*.ipr
-*.iws
 *.iml
-.idea
+*.launch
+__pycache__/
+src/generated/**/.cache/
+.local/
+backup/
 
-# gradle
-build
-.gradle
-
-# other
-eclipse
-run
-
-# Files from Forge MDK
-forge*changelog.txt
+# Dependências locais e credenciais
+/libs/
+/local.properties
+.env
+.env.*
+*.pem
+*.p12
+*.key

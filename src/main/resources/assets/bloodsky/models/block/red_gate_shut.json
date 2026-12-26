@@ -1,0 +1,107 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/crimson_planks",
+    "all": "minecraft:block/crimson_planks",
+    "wood": "minecraft:block/red_nether_bricks",
+    "lock": "minecraft:block/oxidized_copper"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        7
+      ],
+      "to": [
+        16,
+        16,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#all"
+        },
+        "down": {
+          "texture": "#all"
+        },
+        "north": {
+          "texture": "#all"
+        },
+        "south": {
+          "texture": "#all"
+        },
+        "east": {
+          "texture": "#all"
+        },
+        "west": {
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        0,
+        6.6
+      ],
+      "to": [
+        5,
+        16,
+        9.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        7,
+        6.3
+      ],
+      "to": [
+        4.5,
+        8,
+        9.7
+      ],
+      "faces": {
+        "up": {
+          "texture": "#lock"
+        },
+        "down": {
+          "texture": "#lock"
+        },
+        "north": {
+          "texture": "#lock"
+        },
+        "south": {
+          "texture": "#lock"
+        },
+        "east": {
+          "texture": "#lock"
+        },
+        "west": {
+          "texture": "#lock"
+        }
+      }
+    }
+  ]
+}

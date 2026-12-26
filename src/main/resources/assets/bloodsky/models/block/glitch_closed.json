@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "bloodsky:block/glitch_portal",
+    "all": "bloodsky:block/forgotten_wood",
+    "metal": "bloodsky:block/silent_stone",
+    "ivory": "bloodsky:block/white_grass_top",
+    "coral": "bloodsky:block/red_sandstone_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#all"
+        },
+        "south": {
+          "texture": "#all"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:translucent"
+}

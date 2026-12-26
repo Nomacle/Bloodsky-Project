@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:white_grass"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.procession"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.procession.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/shepherd"
+}

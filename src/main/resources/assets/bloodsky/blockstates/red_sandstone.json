@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "bloodsky:block/red_sandstone",
+      "y": 0
+    }
+  }
+}

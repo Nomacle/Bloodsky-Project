@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:name_stone"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.stone3"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.stone3.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/stone2"
+}

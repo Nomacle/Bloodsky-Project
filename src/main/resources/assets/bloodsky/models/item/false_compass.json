@@ -1,0 +1,104 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bloodsky:item/false_compass"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "bloodsky:angle": 0.0
+      },
+      "model": "bloodsky:item/false_compass_0"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.0625
+      },
+      "model": "bloodsky:item/false_compass_1"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.125
+      },
+      "model": "bloodsky:item/false_compass_2"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.1875
+      },
+      "model": "bloodsky:item/false_compass_3"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.25
+      },
+      "model": "bloodsky:item/false_compass_4"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.3125
+      },
+      "model": "bloodsky:item/false_compass_5"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.375
+      },
+      "model": "bloodsky:item/false_compass_6"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.4375
+      },
+      "model": "bloodsky:item/false_compass_7"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.5
+      },
+      "model": "bloodsky:item/false_compass_8"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.5625
+      },
+      "model": "bloodsky:item/false_compass_9"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.625
+      },
+      "model": "bloodsky:item/false_compass_10"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.6875
+      },
+      "model": "bloodsky:item/false_compass_11"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.75
+      },
+      "model": "bloodsky:item/false_compass_12"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.8125
+      },
+      "model": "bloodsky:item/false_compass_13"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.875
+      },
+      "model": "bloodsky:item/false_compass_14"
+    },
+    {
+      "predicate": {
+        "bloodsky:angle": 0.9375
+      },
+      "model": "bloodsky:item/false_compass_15"
+    }
+  ]
+}

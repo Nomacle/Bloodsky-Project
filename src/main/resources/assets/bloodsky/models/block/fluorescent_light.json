@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "bloodsky:block/fluorescent_light",
+    "all": "bloodsky:block/fluorescent_light",
+    "metal": "bloodsky:block/silent_stone",
+    "ivory": "bloodsky:block/white_grass_top",
+    "coral": "bloodsky:block/red_sandstone_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        14,
+        4
+      ],
+      "to": [
+        16,
+        16,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#all"
+        },
+        "south": {
+          "texture": "#all"
+        },
+        "east": {
+          "texture": "#all"
+        },
+        "west": {
+          "texture": "#all"
+        },
+        "up": {
+          "texture": "#all"
+        },
+        "down": {
+          "texture": "#all"
+        }
+      }
+    }
+  ]
+}

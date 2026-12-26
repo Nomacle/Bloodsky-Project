@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:empty_frame"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.false_memory"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.false_memory.desc"
+    },
+    "frame": "task",
+    "hidden": true,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/root"
+}

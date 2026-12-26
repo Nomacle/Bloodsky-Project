@@ -1,6 +1,8 @@
 {
-  "parent": "block/cube_all",
+  "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "all": "bloodsky:block/dot"
+    "side": "bloodsky:block/dot",
+    "bottom": "bloodsky:block/dot_top",
+    "top": "bloodsky:block/dot_top"
   }
 }

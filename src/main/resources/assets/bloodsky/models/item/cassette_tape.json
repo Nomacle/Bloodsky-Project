@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bloodsky:item/cassette_tape"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "bloodsky:tape": 0
+      },
+      "model": "bloodsky:item/cassette_tape_0"
+    },
+    {
+      "predicate": {
+        "bloodsky:tape": 1
+      },
+      "model": "bloodsky:item/cassette_tape_1"
+    },
+    {
+      "predicate": {
+        "bloodsky:tape": 2
+      },
+      "model": "bloodsky:item/cassette_tape_2"
+    }
+  ]
+}

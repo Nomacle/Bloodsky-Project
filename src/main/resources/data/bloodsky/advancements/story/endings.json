@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:forgotten_photo"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.endings"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.endings.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/ritual"
+}

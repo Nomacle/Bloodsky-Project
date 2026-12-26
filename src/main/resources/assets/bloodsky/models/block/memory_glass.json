@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bloodsky:block/memory_glass"
+  },
+  "render_type": "minecraft:translucent"
+}

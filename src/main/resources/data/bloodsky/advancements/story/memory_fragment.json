@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:memory_fragment"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.memory_fragment"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.memory_fragment.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/dream"
+}

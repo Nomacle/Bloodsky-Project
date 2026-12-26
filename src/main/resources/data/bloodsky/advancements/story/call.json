@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:old_phone"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.call"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.call.desc"
+    },
+    "frame": "task",
+    "hidden": true,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/root"
+}

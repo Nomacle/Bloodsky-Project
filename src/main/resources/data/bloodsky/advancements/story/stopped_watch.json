@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:stopped_watch"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.stopped_watch"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.stopped_watch.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/nightmare"
+}

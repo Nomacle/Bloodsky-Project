@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "bloodsky:block/white_grass",
+    "bottom": "bloodsky:block/white_grass_bottom",
+    "top": "bloodsky:block/white_grass_top"
+  }
+}

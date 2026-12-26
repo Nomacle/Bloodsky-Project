@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:bloodsky_book"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.root"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "bloodsky:textures/block/silent_stone.png"
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bloodsky:bloodsky_book"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

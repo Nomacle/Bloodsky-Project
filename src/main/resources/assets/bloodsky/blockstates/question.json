@@ -1,7 +1,8 @@
 {
   "variants": {
     "": {
-      "model": "bloodsky:block/question"
+      "model": "bloodsky:block/question",
+      "y": 0
     }
   }
 }

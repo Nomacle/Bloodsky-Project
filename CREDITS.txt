@@ -63,3 +63,17 @@ with credit to it's authors.
 Forge Mod Loader downloads components from the Minecraft Coder Pack
 (http://mcp.ocean-labs.de/index.php/Main_Page) with kind permission from the MCP team.
 
+
+BloodSky 1.4.0 - Event Director
+Autores do BloodSky: João, Luís. Créditos originais mantidos.
+Bibliotecas externas: GeckoLib, SmartBrainLib, Player Animator e Lodestone.
+Consulte THIRD_PARTY_LICENSES.md para autoria, licenças e usos.
+
+BloodSky 1.5.0 • Achievements & Refinement
+GitStudio • Carlos, Linconl, João e Luís
+Modelos, texturas, animações e interface produzidos para o projeto.
+Voz e efeito do Sorridente produzidos com OpenAI Sound. Referências visuais fornecidas pelo autor.
+
+BloodSky 1.6.0 • Âncora da Realidade
+Curios API por C4. Cutscene API opcional por TheWinNT.
+Ícone original da Âncora e animação de alcance criados para o BloodSky.

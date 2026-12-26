@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,open=true,linked=true": {
+      "model": "bloodsky:block/red_gate_field",
+      "y": 0
+    },
+    "facing=north,open=true,linked=false": {
+      "model": "bloodsky:block/red_gate",
+      "y": 0
+    },
+    "facing=north,open=false,linked=true": {
+      "model": "bloodsky:block/red_gate_shut",
+      "y": 0
+    },
+    "facing=north,open=false,linked=false": {
+      "model": "bloodsky:block/red_gate_closed",
+      "y": 0
+    },
+    "facing=east,open=true,linked=true": {
+      "model": "bloodsky:block/red_gate_field",
+      "y": 90
+    },
+    "facing=east,open=true,linked=false": {
+      "model": "bloodsky:block/red_gate",
+      "y": 90
+    },
+    "facing=east,open=false,linked=true": {
+      "model": "bloodsky:block/red_gate_shut",
+      "y": 90
+    },
+    "facing=east,open=false,linked=false": {
+      "model": "bloodsky:block/red_gate_closed",
+      "y": 90
+    },
+    "facing=south,open=true,linked=true": {
+      "model": "bloodsky:block/red_gate_field",
+      "y": 180
+    },
+    "facing=south,open=true,linked=false": {
+      "model": "bloodsky:block/red_gate",
+      "y": 180
+    },
+    "facing=south,open=false,linked=true": {
+      "model": "bloodsky:block/red_gate_shut",
+      "y": 180
+    },
+    "facing=south,open=false,linked=false": {
+      "model": "bloodsky:block/red_gate_closed",
+      "y": 180
+    },
+    "facing=west,open=true,linked=true": {
+      "model": "bloodsky:block/red_gate_field",
+      "y": 270
+    },
+    "facing=west,open=true,linked=false": {
+      "model": "bloodsky:block/red_gate",
+      "y": 270
+    },
+    "facing=west,open=false,linked=true": {
+      "model": "bloodsky:block/red_gate_shut",
+      "y": 270
+    },
+    "facing=west,open=false,linked=false": {
+      "model": "bloodsky:block/red_gate_closed",
+      "y": 270
+    }
+  }
+}

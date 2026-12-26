@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "bloodsky:block/cloud_step",
+    "all": "bloodsky:block/cloud_step",
+    "metal": "bloodsky:block/silent_stone",
+    "ivory": "bloodsky:block/white_grass_top",
+    "coral": "bloodsky:block/red_sandstone_top",
+    "cap": "bloodsky:block/cloud_step_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#all"
+        },
+        "south": {
+          "texture": "#all"
+        },
+        "east": {
+          "texture": "#all"
+        },
+        "west": {
+          "texture": "#all"
+        },
+        "up": {
+          "texture": "#cap"
+        },
+        "down": {
+          "texture": "#all"
+        }
+      }
+    }
+  ]
+}

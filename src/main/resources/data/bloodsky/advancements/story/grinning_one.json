@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:night_brick"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.grinning_one"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.grinning_one.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/other"
+}

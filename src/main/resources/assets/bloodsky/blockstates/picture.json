@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "bloodsky:block/picture",
+      "y": 0
+    }
+  }
+}

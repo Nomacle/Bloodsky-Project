@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:white_flower"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.shepherd"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.shepherd.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/silhouette"
+}

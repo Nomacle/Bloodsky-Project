@@ -1,0 +1,442 @@
+{
+  "book_open": {
+    "subtitle": "subtitle.bloodsky.book_open",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/book_open",
+        "stream": false
+      }
+    ]
+  },
+  "page_turn": {
+    "subtitle": "subtitle.bloodsky.page_turn",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/page_turn_0",
+        "stream": false
+      },
+      {
+        "name": "bloodsky:effects/page_turn_1",
+        "stream": false
+      },
+      {
+        "name": "bloodsky:effects/page_turn_2",
+        "stream": false
+      }
+    ]
+  },
+  "book_close": {
+    "subtitle": "subtitle.bloodsky.book_close",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/book_close",
+        "stream": false
+      }
+    ]
+  },
+  "step_echo": {
+    "subtitle": "subtitle.bloodsky.step_echo",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/step_echo_0",
+        "stream": false
+      },
+      {
+        "name": "bloodsky:effects/step_echo_1",
+        "stream": false
+      }
+    ]
+  },
+  "knock": {
+    "subtitle": "subtitle.bloodsky.knock",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/knock_0",
+        "stream": false
+      },
+      {
+        "name": "bloodsky:effects/knock_1",
+        "stream": false
+      }
+    ]
+  },
+  "wall_mining": {
+    "subtitle": "subtitle.bloodsky.wall_mining",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/wall_mining_0",
+        "stream": false
+      },
+      {
+        "name": "bloodsky:effects/wall_mining_1",
+        "stream": false
+      }
+    ]
+  },
+  "door_creak": {
+    "subtitle": "subtitle.bloodsky.door_creak",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/door_creak_0",
+        "stream": false
+      },
+      {
+        "name": "bloodsky:effects/door_creak_1",
+        "stream": false
+      }
+    ]
+  },
+  "breath": {
+    "subtitle": "subtitle.bloodsky.breath",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/breath",
+        "stream": false
+      }
+    ]
+  },
+  "distant_cry": {
+    "subtitle": "subtitle.bloodsky.distant_cry",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/distant_cry",
+        "stream": false
+      }
+    ]
+  },
+  "wind": {
+    "subtitle": "subtitle.bloodsky.wind",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/wind",
+        "stream": false
+      }
+    ]
+  },
+  "static": {
+    "subtitle": "subtitle.bloodsky.static",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/static",
+        "stream": false
+      }
+    ]
+  },
+  "phone_ring": {
+    "subtitle": "subtitle.bloodsky.phone_ring",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/phone_ring",
+        "stream": false
+      }
+    ]
+  },
+  "clock_tick": {
+    "subtitle": "subtitle.bloodsky.clock_tick",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/clock_tick",
+        "stream": false
+      }
+    ]
+  },
+  "desk_hum": {
+    "subtitle": "subtitle.bloodsky.desk_hum",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/desk_hum",
+        "stream": false
+      }
+    ]
+  },
+  "drawer": {
+    "subtitle": "subtitle.bloodsky.drawer",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/drawer",
+        "stream": false
+      }
+    ]
+  },
+  "shepherd_bell": {
+    "subtitle": "subtitle.bloodsky.shepherd_bell",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/shepherd_bell",
+        "stream": false
+      }
+    ]
+  },
+  "tower_bell": {
+    "subtitle": "subtitle.bloodsky.tower_bell",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/tower_bell",
+        "stream": false
+      }
+    ]
+  },
+  "listener_repeat": {
+    "subtitle": "subtitle.bloodsky.listener_repeat",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/listener_repeat",
+        "stream": false
+      }
+    ]
+  },
+  "mother_wood": {
+    "subtitle": "subtitle.bloodsky.mother_wood",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/mother_wood",
+        "stream": false
+      }
+    ]
+  },
+  "portal_open": {
+    "subtitle": "subtitle.bloodsky.portal_open",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/portal_open",
+        "stream": false
+      }
+    ]
+  },
+  "portal_cross": {
+    "subtitle": "subtitle.bloodsky.portal_cross",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/portal_cross",
+        "stream": false
+      }
+    ]
+  },
+  "portal_return": {
+    "subtitle": "subtitle.bloodsky.portal_return",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/portal_return",
+        "stream": false
+      }
+    ]
+  },
+  "stone_take": {
+    "subtitle": "subtitle.bloodsky.stone_take",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/stone_take",
+        "stream": false
+      }
+    ]
+  },
+  "memory_found": {
+    "subtitle": "subtitle.bloodsky.memory_found",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/memory_found",
+        "stream": false
+      }
+    ]
+  },
+  "music_box": {
+    "subtitle": "subtitle.bloodsky.music_box",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/music_box",
+        "stream": false
+      }
+    ]
+  },
+  "chair_slide": {
+    "subtitle": "subtitle.bloodsky.chair_slide",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/chair_slide",
+        "stream": false
+      }
+    ]
+  },
+  "dream_wake": {
+    "subtitle": "subtitle.bloodsky.dream_wake",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/dream_wake",
+        "stream": false
+      }
+    ]
+  },
+  "core_align": {
+    "subtitle": "subtitle.bloodsky.core_align",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/core_align",
+        "stream": false
+      }
+    ]
+  },
+  "music.yesterday": {
+    "subtitle": "subtitle.bloodsky.music.yesterday",
+    "sounds": [
+      {
+        "name": "bloodsky:music/yesterday",
+        "stream": true
+      }
+    ]
+  },
+  "music.yesterday_resolved": {
+    "subtitle": "subtitle.bloodsky.music.yesterday_resolved",
+    "sounds": [
+      {
+        "name": "bloodsky:music/yesterday_resolved",
+        "stream": true
+      }
+    ]
+  },
+  "music.someone_else": {
+    "subtitle": "subtitle.bloodsky.music.someone_else",
+    "sounds": [
+      {
+        "name": "bloodsky:music/someone_else",
+        "stream": true
+      }
+    ]
+  },
+  "music.sixteen_thirty": {
+    "subtitle": "subtitle.bloodsky.music.sixteen_thirty",
+    "sounds": [
+      {
+        "name": "bloodsky:music/sixteen_thirty",
+        "stream": true
+      }
+    ]
+  },
+  "music.fluorescent": {
+    "subtitle": "subtitle.bloodsky.music.fluorescent",
+    "sounds": [
+      {
+        "name": "bloodsky:music/fluorescent",
+        "stream": true
+      }
+    ]
+  },
+  "music.no_signal": {
+    "subtitle": "subtitle.bloodsky.music.no_signal",
+    "sounds": [
+      {
+        "name": "bloodsky:music/no_signal",
+        "stream": true
+      }
+    ]
+  },
+  "music.familiar_places": {
+    "subtitle": "subtitle.bloodsky.music.familiar_places",
+    "sounds": [
+      {
+        "name": "bloodsky:music/familiar_places",
+        "stream": true
+      }
+    ]
+  },
+  "music.it_remembers": {
+    "subtitle": "subtitle.bloodsky.music.it_remembers",
+    "sounds": [
+      {
+        "name": "bloodsky:music/it_remembers",
+        "stream": true
+      }
+    ]
+  },
+  "music.mother": {
+    "subtitle": "subtitle.bloodsky.music.mother",
+    "sounds": [
+      {
+        "name": "bloodsky:music/mother",
+        "stream": true
+      }
+    ]
+  },
+  "music.red_horizon": {
+    "subtitle": "subtitle.bloodsky.music.red_horizon",
+    "sounds": [
+      {
+        "name": "bloodsky:music/red_horizon",
+        "stream": true
+      }
+    ]
+  },
+  "music.everything_we_lost": {
+    "subtitle": "subtitle.bloodsky.music.everything_we_lost",
+    "sounds": [
+      {
+        "name": "bloodsky:music/everything_we_lost",
+        "stream": true
+      }
+    ]
+  },
+  "music.home": {
+    "subtitle": "subtitle.bloodsky.music.home",
+    "sounds": [
+      {
+        "name": "bloodsky:music/home",
+        "stream": true
+      }
+    ]
+  },
+  "music.until_next_time": {
+    "subtitle": "subtitle.bloodsky.music.until_next_time",
+    "sounds": [
+      {
+        "name": "bloodsky:music/until_next_time",
+        "stream": true
+      }
+    ]
+  },
+  "music.empty_music": {
+    "subtitle": "subtitle.bloodsky.music.empty_music",
+    "sounds": [
+      {
+        "name": "bloodsky:music/empty_music",
+        "stream": true
+      }
+    ]
+  },
+  "pale_step": {
+    "subtitle": "subtitle.bloodsky.pale_step",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/pale_step",
+        "stream": false
+      }
+    ]
+  },
+  "pale_breath": {
+    "subtitle": "subtitle.bloodsky.pale_breath",
+    "sounds": [
+      {
+        "name": "bloodsky:effects/pale_breath",
+        "stream": false
+      }
+    ]
+  },
+  "smile_voice": {
+    "subtitle": "subtitle.bloodsky.smile_voice",
+    "sounds": [
+      {
+        "name": "bloodsky:fx/smile_voice",
+        "stream": false,
+        "attenuation_distance": 44
+      }
+    ]
+  },
+  "smile_cry": {
+    "subtitle": "subtitle.bloodsky.smile_cry",
+    "sounds": [
+      {
+        "name": "bloodsky:fx/smile_cry",
+        "stream": false,
+        "attenuation_distance": 44
+      }
+    ]
+  }
+}

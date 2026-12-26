@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "model": "bloodsky:block/school_desk",
+      "y": 0
+    },
+    "facing=east,open=false": {
+      "model": "bloodsky:block/school_desk",
+      "y": 90
+    },
+    "facing=south,open=false": {
+      "model": "bloodsky:block/school_desk",
+      "y": 180
+    },
+    "facing=west,open=false": {
+      "model": "bloodsky:block/school_desk",
+      "y": 270
+    },
+    "facing=north,open=true": {
+      "model": "bloodsky:block/school_desk_open",
+      "y": 0
+    },
+    "facing=east,open=true": {
+      "model": "bloodsky:block/school_desk_open",
+      "y": 90
+    },
+    "facing=south,open=true": {
+      "model": "bloodsky:block/school_desk_open",
+      "y": 180
+    },
+    "facing=west,open=true": {
+      "model": "bloodsky:block/school_desk_open",
+      "y": 270
+    }
+  }
+}

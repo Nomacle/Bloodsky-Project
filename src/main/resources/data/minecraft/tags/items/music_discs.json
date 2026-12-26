@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bloodsky:disc_meadow",
+    "bloodsky:disc_archive",
+    "bloodsky:disc_home",
+    "bloodsky:disc_lost"
+  ]
+}

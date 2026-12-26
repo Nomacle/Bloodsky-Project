@@ -1,6 +1,8 @@
 {
-  "parent": "block/cube_all",
+  "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "all": "bloodsky:block/exclamation"
+    "side": "bloodsky:block/exclamation",
+    "bottom": "bloodsky:block/exclamation_top",
+    "top": "bloodsky:block/exclamation_top"
   }
 }

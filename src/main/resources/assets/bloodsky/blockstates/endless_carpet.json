@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "bloodsky:block/endless_carpet",
+      "y": 0
+    }
+  }
+}

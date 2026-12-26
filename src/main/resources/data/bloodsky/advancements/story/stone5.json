@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:absence_stone"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.stone5"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.stone5.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/stone4"
+}

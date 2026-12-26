@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:red_sandstone"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.day19"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.day19.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/day15"
+}

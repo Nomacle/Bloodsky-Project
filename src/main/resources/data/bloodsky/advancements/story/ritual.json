@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:reality_anchor"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.ritual"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.ritual.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/stone5"
+}

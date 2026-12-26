@@ -1,6 +1,9 @@
 {
   "variants": {
-    "": {
+    "open=false": {
+      "model": "bloodsky:block/glitch_closed"
+    },
+    "open=true": {
       "model": "bloodsky:block/glitch_portal"
     }
   }

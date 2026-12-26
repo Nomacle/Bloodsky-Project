@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:white_chair"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.silhouette"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.silhouette.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/root"
+}

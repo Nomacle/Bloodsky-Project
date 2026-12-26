@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:last_memory"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.origin"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.origin.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/ritual"
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "filled=0": {
+      "model": "bloodsky:block/memory_core0",
+      "y": 0
+    },
+    "filled=1": {
+      "model": "bloodsky:block/memory_core1",
+      "y": 0
+    },
+    "filled=2": {
+      "model": "bloodsky:block/memory_core2",
+      "y": 0
+    },
+    "filled=3": {
+      "model": "bloodsky:block/memory_core3",
+      "y": 0
+    },
+    "filled=4": {
+      "model": "bloodsky:block/memory_core4",
+      "y": 0
+    },
+    "filled=5": {
+      "model": "bloodsky:block/memory_core5",
+      "y": 0
+    }
+  }
+}

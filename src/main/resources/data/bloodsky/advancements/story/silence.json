@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "bloodsky:silent_stone"
+    },
+    "title": {
+      "translate": "advancement.bloodsky.silence"
+    },
+    "description": {
+      "translate": "advancement.bloodsky.silence.desc"
+    },
+    "frame": "task",
+    "hidden": true,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "bloodsky:story/root"
+}

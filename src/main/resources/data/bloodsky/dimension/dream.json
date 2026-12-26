@@ -1,0 +1,18 @@
+{
+  "type": "bloodsky:dream",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "bloodsky:dream",
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "lakes": false,
+      "features": false,
+      "structure_overrides": []
+    }
+  }
+}

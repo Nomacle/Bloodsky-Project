@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "bloodsky:block/crack_2",
+      "x": 0,
+      "y": 0
+    },
+    "facing=down": {
+      "model": "bloodsky:block/crack_2",
+      "x": 180,
+      "y": 0
+    },
+    "facing=north": {
+      "model": "bloodsky:block/crack_2",
+      "x": 90,
+      "y": 0
+    },
+    "facing=south": {
+      "model": "bloodsky:block/crack_2",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "bloodsky:block/crack_2",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "bloodsky:block/crack_2",
+      "x": 90,
+      "y": 270
+    }
+  }
+}
